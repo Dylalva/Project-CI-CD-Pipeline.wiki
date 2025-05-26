@@ -84,14 +84,9 @@ Antes de empezar, asegúrate de tener:
 3. ### Define el Pipeline en Jenkins
 
    * **Freestyle Job** o **Pipeline Job** con un `Jenkinsfile`.
+   > En este Repositorio se encuentra un archivo `Jenkinsfile`.
 
-4. ### Configura `kubectl` y Manifiestos en AKS
-
-   * Guarda tus archivos `.yaml` de despliegue (Deployment, Service, Ingress) en el repositorio, por ejemplo en `k8s/`.
-   * Asegúrate de que el **Service Principal** de Jenkins tenga permisos para el recurso AKS.
-   * Usa `kubectl apply -f k8s/` en la etapa de despliegue.
-
-5. ### Prueba Final
+4. ### Prueba Final
 
    * Haz un **PUSH** a la rama principal de tu repo GitHub.
    * Observa en Jenkins cómo se dispara el pipeline.
