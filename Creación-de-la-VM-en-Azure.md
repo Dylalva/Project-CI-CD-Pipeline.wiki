@@ -86,11 +86,11 @@ Una vez se creo la Máquina virtual se debe habilitar el puerto 8080, esto con e
 ![Configuración Inicial](https://github.com/user-attachments/assets/d431ab78-34cf-4650-95e9-99111aaa1529)
 ![Imagen de SO](https://github.com/user-attachments/assets/d4c00f96-dfaf-49f9-b26b-26b9deaaf583)
 ![Seguridad](https://github.com/user-attachments/assets/f48f674d-327c-40fd-a7c1-603ac53a55c2)
-![Revisión y Creación](https://github.com/user-attachments/assets/625d415b-cc38-474c-b9d4-6e42721
-![Reglas de Red](https://github.com/user-attachments/assets/238b1e3a-615e-
+![Revisión y Creación](https://github.com/user-attachments/assets/625d415b-cc38-474c-b9d4-6e42721dfa8a)
+![Reglas de Red](https://github.com/user-attachments/assets/238b1e3a-615e-4f43-b653-3c820b46335b)
 ![Agregar puerto de entrada](https://github.com/user-attachments/assets/11a145e5-3903-4386-b6f2-03895dc0a1f1)
-4f43-b653-3c820b46335b)
-dfa8a)
+
+
 
 
 
