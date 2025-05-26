@@ -61,8 +61,9 @@ curl -sL https://aka.ms/InstallAzureCLIDeb | bash
 ## 8. Descargar Docker en el contenedor
 
 ```Bash
-sudo apt-get update
-sudo
+apt-get update
+apt-get install -y docker.io
+```
 ---
 
 # Configuración de **Jenkins**
