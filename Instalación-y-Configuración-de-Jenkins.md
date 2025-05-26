@@ -131,7 +131,7 @@ El registrar el usuario **Jenkins** le dará la dirección con la cual puede acc
 
 4. **Seleccionar e instalar plugins**
 
-   * Marca los plugins que deseas instalar, como **Azure Credentials** y **Azure CLI**.
+   * Marca los plugins que deseas instalar, como **Azure Credentials**, **Azure CLI**, **Docker** y **Docker Pipeline**.
    * Haz clic en el botón **Install** para comenzar la instalación de los plugins seleccionados.
 
 5. **Esperar a que finalice la instalación**
