@@ -70,7 +70,7 @@ Antes de empezar, asegúrate de tener:
 
 2. ### Configura Jenkins en tu VM de Azure
    #### Creación de la VM de **Azure**
-   [Crear VM en Azure](Creación-de-la-VM-en-AZURE)
+   [Crear VM en Azure](Creación-de-la-VM-en-Azure)
 
    * Instala los plugins de **Docker**, **Git** y **Kubernetes CLI**.
    * Crea **Credentials** para:
