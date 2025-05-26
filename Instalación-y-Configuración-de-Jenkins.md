@@ -175,3 +175,27 @@ El registrar el usuario **Jenkins** le dará la dirección con la cual puede acc
 ---
 
 Y **Listo** ya tienes tu **pipeline**!!
+![Screenshot 2025-05-26 004708](https://github.com/user-attachments/assets/5edd6ec8-c0dd-4cb4-a0ba-e4132d4c2977)
+
+![Screenshot 2025-05-26 004744](https://github.com/user-attachments/assets/e40c2019-2e65-454e-bc4b-845101eeb279)
+
+![Screenshot 2025-05-26 004829](https://github.com/user-attachments/assets/09e9a015-8e21-4b71-b2d2-80244975f0d9)
+
+![Screenshot 2025-05-26 004902](https://github.com/user-attachments/assets/90fddfdd-b457-4950-a4ef-4a183b0b8b87)
+
+![Screenshot 2025-05-26 005144](https://github.com/user-attachments/assets/2edc197a-7fb8-420d-b055-c55e5e4ce4db)
+
+![Screenshot 2025-05-26 005202](https://github.com/user-attachments/assets/2ab1aba1-ba37-4cdf-a514-1bfe56bd2e4d)
+
+![Screenshot 2025-05-26 005251](https://github.com/user-attachments/assets/0f4d76c6-6ce5-4b2d-8633-edbc46c8592e)
+
+![Screenshot 2025-05-26 005610](https://github.com/user-attachments/assets/ffc97811-69e2-4668-b563-9bec84aacbad)
+
+![Screenshot 2025-05-26 005623](https://github.com/user-attachments/assets/ee39aec0-de35-4056-9be4-be8ecc54484c)
+
+![Screenshot 2025-05-26 005633](https://github.com/user-attachments/assets/e1698ab7-5584-40a9-ae5a-49d9f42d7557)
+
+![Screenshot 2025-05-26 005642](https://github.com/user-attachments/assets/fbf3d04c-40c4-46e0-8532-45ec907a0898)
+
+![Screenshot 2025-05-26 005743](https://github.com/user-attachments/assets/ef62b3b1-59e2-4314-9e4f-5fc0a38d9281)
+
