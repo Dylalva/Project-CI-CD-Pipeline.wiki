@@ -1,62 +1,62 @@
-## 📖 Descripción del Proyecto
+## 📖 Project Description
 
-En esta segunda parte del **Proyecto de Redes**, implementamos un **pipeline de CI/CD** para una aplicación web en **Python (Flask)**, totalmente **contenedorizada** y desplegada en **Azure Kubernetes Service (AKS)**. El flujo general es:
+In this second part of the **Networks Project**, we implement a **CI/CD pipeline** for a **Python (Flask)** web application, fully **containerized** and deployed on **Azure Kubernetes Service (AKS)**. The overall flow is:
 
-1. El código fuente vive en un **repositorio GitHub**.
-2. Un **servidor Jenkins**, alojado en una **máquina virtual de Azure**, detecta cada *push* y:
+1. The source code lives in a **GitHub repository**.
+2. A **Jenkins server**, hosted on an **Azure virtual machine**, detects each push and:
 
-   * Construye la imagen Docker de la aplicación.
-   * La sube a **Docker Hub** (o **Azure Container Registry**).
-3. Un **cluster AKS** extrae la nueva imagen y despliega la aplicación automáticamente.
+   * Builds the Docker image of the application.
+   * Pushes it to **Docker Hub** (or **Azure Container Registry**).
+3. An **AKS cluster** pulls the new image and automatically deploys the application.
 
-Con este pipeline logramos entregas más rápidas, confiables y reproducibles de nuestra app Flask.
-
----
-
-## 🔍 Flujo de Trabajo
-
-1. **Push** en GitHub →
-2. **Jenkins (VM Azure)** detecta cambio →
-3. Construye y empuja la **imagen Docker** →
-4. Actualiza tu **cluster AKS** →
-5. App Corriendo en Azure.
+With this pipeline, we achieve faster, more reliable, and reproducible deliveries of our Flask app.
 
 ---
 
-## 🧰 Tecnologías y Herramientas
+## 🔍 Workflow
 
-* **Python 3.x** y **Flask**
-* **Docker** (para construir imágenes y contenedores)
-* **Jenkins** (instalado en una VM de Azure) / **GitHub Actions**
+1. **Push** to GitHub →
+2. **Jenkins (Azure VM)** detects the change →
+3. Builds and pushes the **Docker image** →
+4. Updates your **AKS cluster** →
+5. App Running on Azure.
+
+---
+
+## 🧰 Technologies and Tools
+
+* **Python 3.x** and **Flask**
+* **Docker** (for building images and containers)
+* **Jenkins** (installed on an Azure VM) / **GitHub Actions**
 * **Docker Hub**
 * **Azure Kubernetes Service (AKS)**
-* **Azure CLI** y **kubectl**
+* **Azure CLI** and **kubectl**
 
 ---
 
-## 📋 Requisitos Previos
+## 📋 Prerequisites
 
-Antes de empezar, asegúrate de tener:
+Before getting started, make sure you have:
 
-1. **Azure Subscription** activa.
-2. Una **VM en Azure** con Jenkins instalado y accesible.
-3. **Cuenta en Docker Hub** (o ACR) y credenciales disponibles.
-4. **Cluster AKS** creado, con `kubectl` configurado en la VM de Jenkins.
-5. **Azure CLI** y **kubectl** instalados donde vayamos a ejecutar comandos.
-6. Acceso al **repositorio GitHub** con tu código Flask y `Dockerfile` listo.
+1. An active **Azure Subscription**.
+2. An **Azure VM** with Jenkins installed and accessible.
+3. A **Docker Hub account** (or ACR) and credentials ready.
+4. An **AKS Cluster** created, with `kubectl` configured on the Jenkins VM.
+5. **Azure CLI** and **kubectl** installed wherever you’ll run the commands.
+6. Access to the **GitHub repository** containing your Flask code and a ready `Dockerfile`.
 
 ---
 
-## 🚀 Pasos para Montar Todo el Entorno
+## 🚀 Steps to Set Up the Entire Environment
 
-1. ### Clona el Repositorio
+1. ### Clone the Repository
 
    ```bash
-   git clone https://github.com/Dylalva/Parte2Redes.git
-   cd Parte2Redes
+   git clone https://github.com/Dylalva/Project-CI-CD-Pipeline.git
+   cd Project-CI-CD-Pipeline
    ```
 
-   Aquí encontrarás:
+   Here you’ll find:
 
    ```
    .
@@ -68,33 +68,37 @@ Antes de empezar, asegúrate de tener:
    └── templates/
    ```
 
-2. ### Configura Jenkins en tu VM de Azure
-   #### Creación de la VM de **Azure**
-   [Crear VM en Azure](Creación-de-la-VM-en-Azure)
-   #### Instalación y creación de Jenkins en la VM de **Azure**
-   [Instalación y Configuración de Jenkins](Instalación-y-Configuración-de-Jenkins)
+2. ### Configure Jenkins on Your Azure VM
 
-   * Instala los plugins de **Docker**, **Git** y **Azure CLI**.
-   * Crea **Credentials** para:
+   #### Create the **Azure VM**
 
-     * **Docker Hub** (usuario/password).
-     * **Azure Service Principal** (para `az aks get-credentials`).
-     * **GitHub** (si tu repo es privado).
+   [Create VM in Azure](Creating-an-Azure-Virtual-Machine)
 
-3. ### Define el Pipeline en Jenkins
+   #### Install and Set Up Jenkins on the **Azure VM**
 
-   * **Freestyle Job** o **Pipeline Job** con un `Jenkinsfile`.
-   > En este Repositorio se encuentra un archivo `Jenkinsfile`.
+   [Jenkins Installation and Configuration](Jenkins-Installation-and-Configuration)
 
-   > Nota: [Vincular Repositorio con Jenkins](Vincular-Repositorio-con-Jenkins)
+   * Install the **Docker**, **Git**, and **Azure CLI** plugins.
+   * Create **Credentials** for:
 
+     * **Docker Hub** (username/password).
+     * **Azure Service Principal** (for `az aks get-credentials`).
+     * **GitHub** (if your repo is private).
 
-4. ### Crear Kubernetes Cluster
-   * [Crear Kubernetes Cluster en Azure](Creación-de-Kubernetes-Cluster-en-Azure)
+3. ### Define the Pipeline in Jenkins
 
-5. ### Prueba Final
+   * Use either a **Freestyle Job** or a **Pipeline Job** with a `Jenkinsfile`.
 
-   * Haz un **PUSH** a la rama principal de tu repo GitHub.
-   * Observa en Jenkins cómo se dispara el pipeline.
-   * Una vez termine, entra a tu **Load Balancer** o dominio configurado para ver la app Flask en producción.
+   > In this repository, you’ll find a `Jenkinsfile`.
 
+   > Note: [Link GitHub Repository with Jenkins](Link-GitHub-Repository-with-Jenkins)
+
+4. ### Create the Kubernetes Cluster
+
+   * [Create Kubernetes Cluster in Azure](Creating-a-Kubernetes-Cluster-on-Azure)
+
+5. ### Final Test
+
+   * Make a **PUSH** to the main branch of your GitHub repo.
+   * Watch Jenkins trigger the pipeline.
+   * Once it finishes, go to your **Load Balancer** or configured domain to see the Flask app running in production.
