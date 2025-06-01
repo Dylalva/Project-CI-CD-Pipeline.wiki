@@ -175,7 +175,7 @@ sudo docker restart jenkins
    * Provide a unique **ID** for the credential (e.g., `dockerhub-cred`).
    * Optionally add a description for easier identification.
 
-> Note: [[How to obtain Docker Hub credentials](https://chatgpt.com/Como-Obtener-credenciales-de-Docker-Hub)](Como-Obtener-credenciales-de-Docker-Hub)
+> Note: [How to obtain Docker Hub credentials](How-to-obtain-Docker-Hub-credentials)
 
 6. **Save credentials**
 
@@ -188,7 +188,7 @@ sudo docker restart jenkins
    * Assign a unique ID like `azure-service-principal` to be used in pipelines.
 
 > Note: Credential IDs must match those used in the `Jenkinsfile`.
-> Note: [[How to obtain Azure credentials](https://chatgpt.com/Como-Obtener-Credenciales-de-Azure)](Como-Obtener-Credenciales-de-Azure)
+> Note: [How to obtain Azure credentials](How-to-obtain-Azure-credentials)
 
 ---
 
