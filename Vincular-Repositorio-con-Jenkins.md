@@ -25,6 +25,6 @@
 ## Anexos
 
 ![setting](https://github.com/user-attachments/assets/ff6d8aa3-adb2-4779-ad8a-766cc1c46719)
-![vinvular](https://github.com/user-attachments/assets/6b932c98-0060-41c3-a48b-7d80c5cc711d)
-![setting](https://github.com/user-attachments/assets/ea448061-49ad-49db-bb05-9fd055f60f2c)
 ![setting](https://github.com/user-attachments/assets/33f4660f-be35-48be-8d28-998aecf4b30d)
+![setting](https://github.com/user-attachments/assets/ea448061-49ad-49db-bb05-9fd055f60f2c)
+![vinvular](https://github.com/user-attachments/assets/6b932c98-0060-41c3-a48b-7d80c5cc711d)
