@@ -2,7 +2,7 @@
 
 1. **Log in to Docker Hub:**
 
-   * Go to [[Docker Hub](https://hub.docker.com/)](https://hub.docker.com) and sign in with your account.
+   * Go to [Docker Hub](https://hub.docker.com/) and sign in with your account.
 
 2. **Go to Account Settings:**
 
